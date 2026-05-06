@@ -1,0 +1,6 @@
+2026-05-05 06:10:24.825276 - [ALERT] Brute Force Attack from 192.168.1.1
+2026-05-05 06:10:24.825276 - [ALERT] Brute Force Attack from 10.0.0.5
+2026-05-05 06:10:24.825276 - [ALERT] Suspicious URL detected
+2026-05-05 06:15:04.104675 - [HIGH] Brute Force Attack detected from IP: 192.168.1.1
+2026-05-05 06:15:04.104675 - [HIGH] Brute Force Attack detected from IP: 10.0.0.5
+2026-05-05 06:15:04.104675 - [HIGH] Phishing risk detected in URL: http://fakebank-login.com
